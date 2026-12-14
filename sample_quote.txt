@@ -1,0 +1,2 @@
+The quick brown fox jumps over the lazy dog.
+SHA-256 is sensitive to even a single bit change.

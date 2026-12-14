@@ -1,0 +1,3 @@
+item_a,10
+item_b,25
+item_c,42

@@ -1,0 +1,3 @@
+- Verify README legal notice
+- Hash every file in test_folder
+- Test one-character modification
